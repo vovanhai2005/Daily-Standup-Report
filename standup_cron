@@ -1,0 +1,7 @@
+# Cron job for daily standup report generation
+# Runs every day at 00:50 (30 minutes from now)
+50 0 * * * /home/vohai/challenge-repo-20251018-035955/generate_daily_standup.sh
+
+# You can also add a backup schedule to make sure it runs even if the first attempt fails
+# This one runs at 9:00 AM daily as a backup
+0 9 * * * /home/vohai/challenge-repo-20251018-035955/generate_daily_standup.sh

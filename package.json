@@ -1,0 +1,26 @@
+{
+  "name": "challenge-repo-20251018-035955",
+  "version": "1.0.0",
+  "description": "## Objective Identify and implement a small project that helps automate, optimize, or improve your own workflow as an Engineer. The project should target something that reduces manual work, simplifies repetitive tasks, or uses AI/MCP to enhance your daily efficiency.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "node index.js",
+    "generate:git": "node index.js --git-only",
+    "generate:jira": "node index.js --jira-only",
+    "generate:ai": "node index.js --use-gemini"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "moment": "^2.30.1",
+    "nodemailer": "^7.0.9",
+    "simple-git": "^3.28.0"
+  }
+}

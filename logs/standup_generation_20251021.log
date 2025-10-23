@@ -1,0 +1,2305 @@
+[2025-10-21 00:24:41] Starting daily standup report generation...
+[2025-10-21 00:24:41] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 3 commits
+Processing 3 commits...
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 3 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:24:42] Standard standup report generated successfully.
+[2025-10-21 00:24:42] Generating AI-enhanced standup report using Gemini...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 3 commits
+Processing 3 commits...
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 3 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Starting Gemini enhancement of complete standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Complete Standup:
+----------------------------------------
+
+```markdown
+# Daily Standup Report - 2025-10-21
+
+**Executive Summary:**  Significant progress was made yesterday on the Git standup report generator, including completion of core functionality and testing. Multiple "historical story" Jira issues were also completed.  Today's focus is on continuing work on drag-and-drop task management and preparing to tackle new issues related to quick filters and detail views.
+
+## Git Activity
+
+### Yesterday's Git Commits:
+
+*   feat: Completed the Git generator
+*   feat: Fix some logic and test the Git generate function
+*   feat: Testing Git standup report function
+
+### Today's Git Commits (Planned):
+
+*   [Planned] Likely to continue iterating on the Git standup report based on testing and feedback. Specific commits will depend on the findings.
+
+**Potential Blockers:** None currently apparent.
+
+**Next Steps:**
+
+*   Review and merge yesterday's Git commits.
+*   Potentially begin incorporating the Git standup report generator into the overall system.
+*   Monitor for feedback on the Git standup report generator and address any issues.
+
+## Jira Updates
+
+### Completed Issues:
+
+*   SSP-23: As a user, I'd like a historical story to show in reports
+*   SSP-22: As a user, I'd like a historical story to show in reports
+*   SSP-21: As a user, I'd like a historical story to show in reports
+*   SSP-20: As a user, I'd like a historical story to show in reports
+*   SSP-19: As a user, I'd like a historical story to show in reports
+*   SSP-18: As a user, I'd like a historical story to show in reports
+*   SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+**Notes:**  The completion of SSP-23 through SSP-18 indicates significant progress on the historical reporting feature.
+
+### In Progress Issues:
+
+*   SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+*   SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+**Potential Blockers:** Difficulties implementing drag and drop functionality across different browsers or devices. Unclear expectations for edge cases when updating status.
+
+**Next Steps:**
+
+*   Continue development on SSP-11 and SSP-10, focusing on cross-browser compatibility.
+*   Clarify any ambiguous edge cases of drag and drop task status updates (e.g., dependencies).
+*   Ensure the drag-and-drop functionality is fully tested.
+
+### To Do Issues:
+
+*   SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+*   SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+*   SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+**Potential Blockers:** Understanding how Quick Filters are intended to be used. Potential overlap with the new historical data.
+
+**Next Steps:**
+
+*   Prioritize SSP-14 and SSP-13 based on dependencies and team bandwidth.
+*   Analyze requirements for Quick Filters and detail views to ensure they align with the overall goals and completed work (historical data).
+*   Assess SSP-7 (sample task) for continued relevance and either complete it or remove/update it.
+```
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Standups:
+----------------------------------------
+1. **Include a brief "Yesterday's Accomplishments" summary, independent of the Git commits.** While the Git commits are listed, a short, high-level summary of what was accomplished *yesterday* in plain language would be helpful. This should go beyond just listing commits and could include a sentence or two about the *impact* of those commits on the project. This is especially important for management to understand the progress in easily digestible terms. For example: "Yesterday, I finished the Git generator and addressed some critical logic errors, which allows us to now automatically generate standup reports from Git history."
+2. **Add a "Blockers/Challenges" section.** This is crucial for team awareness and collaboration. A short list of any roadblocks encountered or anticipated helps the team offer support and allows management to understand potential risks to project timelines. For example: "I'm blocked on SSP-11 until I get clarification on the drag and drop implementation for touch-based devices. Need to check with the UX team".
+3. **Consolidate Jira updates into more succinct summaries.** Instead of listing each completed Jira issue separately, group them by functionality or feature. For example: "Completed work on the 'Historical Story Reporting' feature (SSP-23, SSP-22, SSP-21, SSP-20, SSP-19, SSP-18)". This makes the report easier to scan and highlights key progress areas. For management, a brief summary of each section will provide a birds-eye view.
+4. **Provide a High-Level Priority Plan:** After listing your "To Do" items, add an addendum that briefly highlights the priority for the upcoming day or week and what the team member will be focusing on. This helps ensure everyone's aligned on the most crucial tasks and allows others to see what to expect. For example, "I'll be focusing on SSP-14 first, as it's critical for user onboarding. I'll then move on to SSP-13 as time permits."
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:24:56] AI-enhanced standup report generated successfully.
+[2025-10-21 00:24:56] Generating Git-only AI-enhanced standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+Generating Git-only standup report...
+Collecting Git data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 3 commits
+Processing 3 commits...
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-20' ]
+Starting standup generation with source data: Git data with 3 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Git standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+
+----------------------------------------
+
+Starting Gemini enhancement of Git standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Git Standup:
+----------------------------------------
+
+```markdown
+## Daily Standup Update - 2025-10-21
+
+**Executive Summary:** Progress continues on the Git standup report generator. The core generator and initial testing are complete. Focus today is on addressing potential issues found in testing and pushing the report generation functionality forward. Potential blocker identified: Need to ensure proper error handling and edge-case coverage within the generator.
+
+## Git Activity
+
+### Yesterday's Git Commits:
+
+*   **feat: Completed the Git generator:** Implemented the core functionality for generating standup reports from Git history.
+*   **feat: Fix some logic and test the Git generate function:** Addressed bugs and improved the logic within the Git generator based on initial testing.
+*   **feat: Testing Git standup report function:** Further testing and refinement of the Git standup report generation feature.
+
+### Today's Git Commits:
+
+*   No Git commits for today yet.
+
+## Planned Activities & Next Steps:
+
+*   **Comprehensive Testing and Bug Fixing:** Continue rigorous testing of the Git standup report generator. Address any bugs or inconsistencies identified.
+*   **Error Handling Implementation:** Implement robust error handling within the generator to gracefully handle unexpected scenarios (e.g., missing Git history, invalid file formats).
+*   **Edge Case Coverage:** Test and handle edge cases, such as repositories with very large or very small commit histories, or repositories with unconventional branching strategies.
+*   **Explore Report Formatting Options:** Investigate options for improving the readability and formatting of the generated standup reports (e.g., markdown tables, improved commit message summaries). (Consider this for tomorrow's work depending on the progress of testing today)
+
+## Potential Blockers:
+
+*   **Comprehensive Testing:** Ensuring sufficient test coverage across various Git repository structures and commit histories could take longer than anticipated.
+*   **Error Handling Implementation:** Implementing proper error handling could reveal unexpected complexities and require additional debugging.
+*   **Unforeseen issues during testing:** Identifying critical bugs during testing could delay planned activities.
+
+## Notes:
+
+*   Consider automating the testing process to improve efficiency and reduce the risk of overlooking potential issues.
+*   Share initial report output with the team for feedback on formatting and content.
+```
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Git Standups:
+----------------------------------------
+1. **Add a "Yesterday's Accomplishments/Progress" Section (Beyond Git):** While the Git activity is helpful, the report is missing context on *what* was accomplished. It only tells us commits happened. A separate section or rephrasing the Git section to highlight the *outcomes* of those commits is needed. For example: "Yesterday, I completed the Git generator feature, including fixing logic and testing. This allows us to automatically create Git-based standup reports."
+2. **Include a "Today's Plan/Goals" Section:** What are the specific goals for today? This helps the team understand what's being worked on and facilitates collaboration/unblocking. For example, "Today, I plan to integrate the Git standup report function into the main reporting system and begin testing its end-to-end functionality."
+3. **Include a "Blockers/Challenges" Section:** This is crucial for identifying and addressing potential roadblocks early. Even if there are no blockers, explicitly state "No blockers." Otherwise, detail any issues that are preventing progress or require assistance from others. This is especially important information for management. For example, "Blockers: Encountering unexpected issues with integrating the Git report function with the core reporting system; need to investigate potential compatibility problems."
+4. **Consider Adding Time Estimates for Tasks:** For the "Today's Plan" section, briefly estimating the time required for each task can provide valuable insight into workload distribution and potential bottlenecks. This is valuable information for team leads or project managers. (e.g., "Today's Plan: Integrate Git standup report (2 hours), Test end-to-end functionality (1 hour)").
+5. **Refine Commit Message Descriptions for Clarity:** While "feat: Fix some logic and test the Git generate function" is informative, being more specific improves the report's value. The "feat: Testing Git standup report function" is vague, and could be improved, for example, by stating the tests being performed: *`feat: Add unit tests for Git standup report generation`*.
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+No Git commits for today yet.
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:25:07] Git-only AI-enhanced standup report generated successfully.
+[2025-10-21 00:25:07] Generating Jira-only AI-enhanced standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+Generating Jira-only standup report...
+Collecting Jira data for standup...
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Server is running on port 3000
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: No git data provided
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Jira standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Starting Gemini enhancement of Jira standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Jira Standup:
+----------------------------------------
+
+```markdown
+# Daily Standup Update - 2025-10-21
+
+**Executive Summary:**
+Significant progress was made yesterday with the completion of six user stories related to historical story reporting. Focus today is on completing the drag-and-drop functionality and beginning work on quick filters and the detail view.
+
+## Jira Updates
+
+### Completed Issues:
+
+**Summary:** Six user stories related to displaying historical data in reports were completed.
+
+*   SSP-23: As a user, I'd like a historical story to show in reports
+*   SSP-22: As a user, I'd like a historical story to show in reports
+*   SSP-21: As a user, I'd like a historical story to show in reports
+*   SSP-20: As a user, I'd like a historical story to show in reports
+*   SSP-19: As a user, I'd like a historical story to show in reports
+*   SSP-18: As a user, I'd like a historical story to show in reports
+*   SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+**Next Steps:** Verify the completed stories in a staging environment.
+
+### In Progress Issues:
+
+**Summary:** Focus is on implementing drag-and-drop functionality for updating task and story statuses.
+
+*   SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+*   SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+**Potential Blockers:**  Ensure compatibility between the drag-and-drop functionality for tasks and stories.  Could the different UI/UX create conflict?
+
+**Next Steps:**  Complete implementation and begin testing drag-and-drop functionality.  Consider including a confirmation dialog on status change.
+
+### To Do Issues:
+
+**Summary:** Planning to begin work on quick filters, the detail view, and a sample task breakdown.
+
+*   SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+*   SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+*   SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+**Potential Blockers:**  Dependencies between the detail view (SSP-13) and underlying data structures.
+
+**Next Steps:** Begin implementation of SSP-14 (Quick Filters). Investigate potential dependencies for SSP-13 (Detail View). Break down SSP-7 (Sample task) into sub-tasks with clear acceptance criteria.
+```
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Jira Standups:
+----------------------------------------
+1. **Add context and blockers for "In Progress" issues:** While the report lists "In Progress" issues, it lacks detail about progress made, any roadblocks encountered, or assistance needed. Adding a sentence or two summarizing progress, challenges, and if any help is needed would greatly improve the usefulness of this section. Highlight any blockers preventing progress on SSP-11 or SSP-10 for management.
+2. **Include a brief summary of what was learned/discovered during the completion of the user stories:** The completed issues section feels like a simple issue tracker dump. Adding a sentence or two about key learnings, unexpected challenges overcome, or design decisions made during the completion of those user stories would increase the report's value to the team. This is also a good place to highlight any significant accomplishments or breakthroughs for management.
+3. **Estimate completion dates or timelines:** While "Planning to start" is helpful, it would be more valuable if each item included an estimated completion date or a rough timeline. This would help with sprint planning and resource allocation. This is especially true if any of these issues are critical path items that need management attention.
+4. **Add a "Dependencies" or "Risks" section:** If any of the "To Do" or "In Progress" issues are dependent on other teams or external factors, they should be explicitly mentioned. Similarly, if there are any known risks associated with completing these issues, they should be highlighted, along with any mitigation strategies being considered. This allows management to proactively address potential problems.
+5. **Consider a "Yesterday, Today, Blockers" format:** The standup format already somewhat follows this structure, but explicitly labeling sections as "Yesterday's Accomplishments," "Today's Focus," and "Impediments" would improve clarity and encourage team members to think more holistically about their contributions.
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:25:18] Jira-only AI-enhanced standup report generated successfully.
+[2025-10-21 00:25:18] Daily standup report generation completed.
+[2025-10-21 00:25:18] Reports saved to:
+[2025-10-21 00:25:18]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:25:18]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 00:50:01] Starting daily standup report generation...
+[2025-10-21 00:50:01] Generating standard standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 00:50:01] ERROR: Failed to generate standard standup report. Check log for details.
+[2025-10-21 00:50:01] Generating AI-enhanced standup report using Gemini...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 00:50:01] ERROR: Failed to generate AI-enhanced standup report. Check log for details.
+[2025-10-21 00:50:01] Generating Git-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 00:50:01] ERROR: Failed to generate Git-only AI-enhanced standup report. Check log for details.
+[2025-10-21 00:50:01] Generating Jira-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 00:50:01] ERROR: Failed to generate Jira-only AI-enhanced standup report. Check log for details.
+[2025-10-21 00:50:01] Daily standup report generation completed.
+[2025-10-21 00:50:01] Reports saved to:
+[2025-10-21 00:50:01]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 00:50:01]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 01:11:14] Starting daily standup report generation...
+[2025-10-21 01:11:14] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 4 commits
+Processing 4 commits...
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 4 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:11:15] Standard standup report generated successfully.
+[2025-10-21 01:11:15] Generating AI-enhanced standup report using Gemini...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 4 commits
+Processing 4 commits...
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 4 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Starting Gemini enhancement of complete standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Complete Standup:
+----------------------------------------
+
+```markdown
+# Daily Standup Report - 2025-10-21
+
+**Executive Summary:**
+
+Significant progress was made yesterday on the Git generator and historical story functionality. Today's focus is on integrating Jira and AI enhancements (Gemini 2.0 Flash) to automate standup report generation. Continued progress is being made on backlog grooming activities.
+
+## Git Activity
+
+### Yesterday's Git Commits:
+
+*   **feat:** Completed the Git generator
+*   **feat:** Fixed logic and tested the Git generator function
+*   **feat:** Tested Git standup report function
+
+### Today's Git Commits:
+
+*   **feat:** Add the Jira generator, Gemini 2.0 Flash integration for enhanced standup reports, and a cron job to automate markdown file generation.
+
+**Potential Blockers:**
+
+*   Integration of Gemini 2.0 Flash might present unexpected API challenges or rate limits.
+*   Setting up the cron job and ensuring its reliability could be time-consuming.
+*   No specific time estimation or progress metrics are provided for tasks in progress.
+
+**Next Steps:**
+
+*   Prioritize completing the core functionality of the Jira generator.
+*   Investigate Gemini 2.0 Flash API documentation and implement a basic integration proof-of-concept.
+*   Research and select a suitable cron job scheduling method, taking into account server resources and desired frequency.
+*   Add time estimations on in progress issues to improve report clarity
+
+## Jira Updates
+
+### Completed Issues:
+
+*   SSP-23: As a user, I'd like a historical story to show in reports
+*   SSP-22: As a user, I'd like a historical story to show in reports
+*   SSP-21: As a user, I'd like a historical story to show in reports
+*   SSP-20: As a user, I'd like a historical story to show in reports
+*   SSP-19: As a user, I'd like a historical story to show in reports
+*   SSP-18: As a user, I'd like a historical story to show in reports
+*   SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+
+*   SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+*   SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+**Potential Blockers:**
+
+*   The drag-and-drop functionality may have unforeseen UI/UX issues or require adjustments after user testing.
+
+**Next Steps:**
+
+*   Focus on testing and refining the drag-and-drop functionality.
+
+### To Do Issues:
+
+*   SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+*   SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+*   SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+**Next Steps:**
+
+*   Prioritize the tasks based on roadmap and project goals.
+*   Provide a timeline of when the tasks are expected to be started and completed.
+
+```
+
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Standups:
+----------------------------------------
+1. **Include a brief summary of challenges or blockers encountered.** While the report details accomplishments, it lacks information about obstacles. Adding a section (even a short sentence or two) like "Challenges/Blockers: Encountered an issue with cron job scheduling that needs investigation" would be valuable for the team to understand potential roadblocks and offer assistance. This is especially important for management to gauge project progress and potential risks.
+2. **Provide a more detailed description of the "In Progress" Jira issues.** Currently, the report just lists the issue titles. Include a brief update on progress made on each issue, e.g., "SSP-11: Drag and drop functionality implemented, testing integration with backend services." This provides more context and allows the team to understand the current state of each issue and proactively offer assistance or identify potential roadblocks. Management can use this to understand the progress of the sprint.
+3. **Categorize or group Git commits by related tasks or features.** While the commits are listed, it's not immediately clear how they tie back to the Jira issues. Grouping commits related to specific Jira tickets would improve understanding. For example: "SSP-23: As a user... - feat: Completed the Git generator - feat: Fix some logic and test the Git generate function". This will also make it easier for management to see the connection between code changes and completed features.
+4. **Add a "Next Steps" section outlining the immediate plan for the current day.** This section should build upon the 'Planning to start' 'To Do' Jira issues. This can highlight the upcoming plans and make it easier to collaborate with other developers. For example "Next steps: Complete implementation of Gemini 2.0 integration for AI enhanced markdown files".
+5. **Include an estimated time to completion or risk assessment for "In Progress" items.** If feasible, add a very rough estimate or a qualitative risk assessment (e.g., "on track," "slightly behind," "high risk due to dependency on external API") for each "In Progress" item. This can help management prioritize resources and identify potential delays early on. Even a simple color-coding system (green/yellow/red) could be effective.
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:11:28] AI-enhanced standup report generated successfully.
+[2025-10-21 01:11:28] Generating Git-only AI-enhanced standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Generating Git-only standup report...
+Collecting Git data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 4 commits
+Processing 4 commits...
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Starting standup generation with source data: Git data with 4 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Git standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+
+----------------------------------------
+
+Starting Gemini enhancement of Git standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Git Standup:
+----------------------------------------
+
+```markdown
+# Daily Standup Update - 2025-10-21
+
+**Executive Summary:** Progress made on the Git generator and initial work started on the Jira generator.  Automation of standup report generation (both normal and AI-enhanced) is underway. Potential blocker:  Dependency on Gemini 2.0 Flash for enhanced reporting.
+
+## Git Activity
+
+### Yesterday's Git Commits:
+
+*   **Summary:** Completed implementation and testing of the Git standup report generator.
+
+*   **Details:**
+    *   `feat: Completed the Git generator`
+    *   `feat: Fix some logic and test the Git generate function`
+    *   `feat: Testing Git standup report function`
+
+### Today's Git Commits:
+
+*   **Summary:**  Working on implementing the Jira generator and automating report generation with Gemini 2.0 Flash.
+
+*   **Details:**
+    *   `feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.`
+
+## Potential Blockers:
+
+*   **Gemini 2.0 Flash Availability/Integration:**  The report's enhanced functionality is directly tied to the availability and smooth integration of Gemini 2.0 Flash. Delays or integration issues with Gemini 2.0 Flash will directly impact the completion of the enhanced standup report feature.  This is currently a potential dependency.
+*   **Cron Job Configuration:** Setting up the cron job for automated generation requires careful configuration to ensure reliable and timely execution. Potential issues could arise from incorrect scheduling or permission problems.
+
+## Next Steps:
+
+*   **Complete Jira Generator:** Finish the implementation of the Jira standup report generator.  Consider breaking this into smaller, more manageable commits.
+*   **Gemini 2.0 Flash Integration:**  Verify seamless integration with Gemini 2.0 Flash. If possible, conduct testing with a Gemini 2.0 Flash mock or sandbox environment before full integration.
+*   **Cron Job Configuration & Testing:**  Thoroughly test the cron job configuration in a staging environment before deploying to production. Document the cron job setup for future maintenance.
+*   **Error Handling:** Implement robust error handling for both the generators and the cron job to ensure that failures are properly logged and addressed.
+```
+
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Git Standups:
+----------------------------------------
+1. **Add Time Estimates/Actuals:** Include estimates for the ongoing work (e.g., "feat: - Add the Jira generator... - estimated completion: 2 days"). After completion, include actual time spent. This helps with project tracking, resource allocation, and identifying potential roadblocks. It would be useful for management to see if estimates are accurate and identify if certain tasks take longer than expected to highlight any training opportunities.
+2. **Include Blockers/Dependencies/Risks:** A crucial component missing is any mention of blockers encountered or potential risks. Add a section (perhaps after "Today's Git Commits") to explicitly state any impediments (e.g., "Blocked by: Waiting on API access to Jira instance.") or dependencies (e.g., "Dependent on: Completion of the database schema update.") or potential risks (e.g. "Risk: Gemini 2.0 Flash API rate limits may cause issues with report generation."). This is extremely important for management to understand to take action to unblock teams.
+3. **Clarify Impact/Context (Especially for Management):** While the commit messages are descriptive, the report lacks context for non-technical team members or management. Briefly explain the *why* behind the work. For instance, add a sentence after describing the Jira generator work: "This will allow us to automatically pull Jira task updates into the standup report, saving time and improving accuracy." Highlighting the benefit of new features and how they improve workflow is key to justifying development time.
+4. **Standardize Commit Description Format and Report Sections:** While functional, the commit descriptions are somewhat inconsistent. Enforce a more rigid format (e.g., `feat(jira-generator): Add Jira generator functionality`) to improve clarity and consistency. Also, ensure each report includes consistent sections: "Yesterday's Work," "Today's Work," "Blockers/Dependencies/Risks," and optionally, "Assistance Needed." A standardized format makes it easier to scan and digest the information quickly.
+5. **Highlight Key Accomplishments for Management:** Create a summary section, especially for management, that lists the most significant accomplishments from the previous day. This should be high-level and focus on business value. For example: "Successfully automated Git standup report generation, saving 30 minutes per developer per day, and are working on integrating Jira." This provides immediate insights without needing to read the entire report.
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 1 Git commits:
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:11:39] Git-only AI-enhanced standup report generated successfully.
+[2025-10-21 01:11:39] Generating Jira-only AI-enhanced standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Generating Jira-only standup report...
+Collecting Jira data for standup...
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Server is running on port 3000
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: No git data provided
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Jira standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Starting Gemini enhancement of Jira standup report...
+Enhancing standup report with Gemini...
+Attempting to find a working Gemini model...
+Testing model: models/gemini-2.0-flash
+Found working model: models/gemini-2.0-flash
+Enhanced standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+
+Gemini-Enhanced Jira Standup:
+----------------------------------------
+
+```markdown
+# Daily Standup Report - 2025-10-21
+
+**Executive Summary:**  Significant progress made on historical story reporting (SSP-17 through SSP-23 completed). Focus shifting to improving task management and usability features, specifically drag-and-drop functionality and quick filters.
+
+## Jira Updates
+
+### Completed Issues:
+
+*   **SSP-23:** As a user, I'd like a historical story to show in reports
+*   **SSP-22:** As a user, I'd like a historical story to show in reports
+*   **SSP-21:** As a user, I'd like a historical story to show in reports
+*   **SSP-20:** As a user, I'd like a historical story to show in reports
+*   **SSP-19:** As a user, I'd like a historical story to show in reports
+*   **SSP-18:** As a user, I'd like a historical story to show in reports
+*   **SSP-17:** Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+**Notes:** All completed tasks are related to historical story reporting.  Ensure proper testing and validation of these changes.
+
+### In Progress Issues:
+
+*   **SSP-11:** Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+*   **SSP-10:** As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+**Potential Blockers:**  Are there any known issues with the drag-and-drop functionality (SSP-10 & SSP-11) that might require troubleshooting? Performance considerations should be kept in mind.
+
+**Next Steps:** Prioritize testing the drag-and-drop functionality across different browsers and screen sizes.
+
+### To Do Issues:
+
+*   **SSP-14:** As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+*   **SSP-13:** As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+*   **SSP-7:** This is a sample task. Tasks are used to break down the steps to implement a user story
+
+**Potential Blockers:**  Are there any dependencies between implementing Quick Filters (SSP-14) and the Detail View updates (SSP-13)? Are there any known compatibility issues with existing filters?
+
+**Next Steps:** Begin implementation of Quick Filters (SSP-14) and Detail View updates (SSP-13). Evaluate dependencies between SSP-13 and SSP-14.  Consider creating more tasks to break down SSP-7.
+
+**General Notes:**
+
+*   Consider adding estimated completion dates for tasks in the "In Progress" and "To Do" sections.
+*   After completing the drag-and-drop functionality, plan for user testing.
+```
+----------------------------------------
+
+Generating suggestions for future standups with Gemini...
+
+Gemini Suggestions for Future Jira Standups:
+----------------------------------------
+1. **Add a "Blockers" section:** A crucial component missing is a section explicitly highlighting any blockers preventing progress on in-progress or to-do items. This allows the team and management to quickly identify and address impediments. For example:
+2. *   **Blockers:** None reported
+3. *   **OR:** SSP-11 is blocked by a dependency on the API team's work on endpoint X.
+4. **Include estimated completion dates/ETA on in-progress items:** For each "In Progress" item, a brief estimated completion date (or remaining effort estimate) would provide more visibility into the sprint's progress. This helps in tracking progress and identifying potential risks early. For Example:
+5. *   Working on: SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done" (ETA: 2025-10-22)
+6. *   Working on: SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks) (75% complete, finishing touches)
+7. **Summarize progress/risks for management:** Add a brief (1-2 sentence) "Management Summary" section at the top. This should provide a high-level overview of progress against sprint goals, highlight any significant risks or blockers, and mention any completed items of particular importance. This ensures management can quickly grasp the project's status without delving into all the details. For example:
+8. * **Management Summary:** Good progress today. 6 stories related to historical reporting are complete. SSP-11 is currently blocked by the API team.
+----------------------------------------
+
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:11:52] Jira-only AI-enhanced standup report generated successfully.
+[2025-10-21 01:11:52] Daily standup report generation completed.
+[2025-10-21 01:11:52] Reports saved to:
+[2025-10-21 01:11:52]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:11:52]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 01:45:02] Starting daily standup report generation...
+[2025-10-21 01:45:02] Generating standard standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 01:45:02] ERROR: Failed to generate standard standup report. Check log for details.
+[2025-10-21 01:45:02] Generating AI-enhanced standup report using Gemini...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 01:45:02] ERROR: Failed to generate AI-enhanced standup report. Check log for details.
+[2025-10-21 01:45:02] Generating Git-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 01:45:02] ERROR: Failed to generate Git-only AI-enhanced standup report. Check log for details.
+[2025-10-21 01:45:02] Generating Jira-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 01:45:02] ERROR: Failed to generate Jira-only AI-enhanced standup report. Check log for details.
+[2025-10-21 01:45:02] Daily standup report generation completed.
+[2025-10-21 01:45:02] Reports saved to:
+[2025-10-21 01:45:02]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 01:45:02]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 07:45:01] Starting daily standup report generation...
+[2025-10-21 07:45:01] Generating standard standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 07:45:01] ERROR: Failed to generate standard standup report. Check log for details.
+[2025-10-21 07:45:01] Generating AI-enhanced standup report using Gemini...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 07:45:01] ERROR: Failed to generate AI-enhanced standup report. Check log for details.
+[2025-10-21 07:45:01] Generating Git-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 07:45:02] ERROR: Failed to generate Git-only AI-enhanced standup report. Check log for details.
+[2025-10-21 07:45:02] Generating Jira-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 07:45:02] ERROR: Failed to generate Jira-only AI-enhanced standup report. Check log for details.
+[2025-10-21 07:45:02] Daily standup report generation completed.
+[2025-10-21 07:45:02] Reports saved to:
+[2025-10-21 07:45:02]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 07:45:02]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 09:00:01] Starting daily standup report generation...
+[2025-10-21 09:00:01] Generating standard standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 09:00:01] ERROR: Failed to generate standard standup report. Check log for details.
+[2025-10-21 09:00:01] Generating AI-enhanced standup report using Gemini...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 09:00:01] ERROR: Failed to generate AI-enhanced standup report. Check log for details.
+[2025-10-21 09:00:01] Generating Git-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 09:00:01] ERROR: Failed to generate Git-only AI-enhanced standup report. Check log for details.
+[2025-10-21 09:00:01] Generating Jira-only AI-enhanced standup report...
+file:///home/vohai/challenge-repo-20251018-035955/src/services/jiraService.js:42
+            console.log(`Found ${assignedIssuesResponse.data.issues?.length || 0} assigned issues`);
+                                                                    ^
+
+SyntaxError: Unexpected token '.'
+    at Loader.moduleStrategy (internal/modules/esm/translators.js:133:18)
+[2025-10-21 09:00:01] ERROR: Failed to generate Jira-only AI-enhanced standup report. Check log for details.
+[2025-10-21 09:00:01] Daily standup report generation completed.
+[2025-10-21 09:00:01] Reports saved to:
+[2025-10-21 09:00:01]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 09:00:01]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 10:55:58] Starting daily standup report generation...
+[2025-10-21 10:55:58] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 10:57:01] Starting daily standup report generation...
+[2025-10-21 10:57:01] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 10:57:11] Starting daily standup report generation...
+[2025-10-21 10:57:11] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 10:59:46] Starting daily standup report generation...
+[2025-10-21 10:59:46] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 10:59:54] Starting daily standup report generation...
+[2025-10-21 10:59:54] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:07:33] Starting daily standup report generation...
+[2025-10-21 11:07:33] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:07:44] Starting daily standup report generation...
+[2025-10-21 11:07:44] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:18:46] Starting daily standup report generation...
+[2025-10-21 11:18:46] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:19:41] Starting daily standup report generation...
+[2025-10-21 11:19:41] Generating standard standup report...
+node:internal/errors:496
+    ErrorCaptureStackTrace(err);
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js' imported from /home/vohai/challenge-repo-20251018-035955/index.js
+    at new NodeError (node:internal/errors:405:5)
+    at finalizeResolution (node:internal/modules/esm/resolve:327:11)
+    at moduleResolve (node:internal/modules/esm/resolve:980:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:404:12)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:373:25)
+    at ModuleLoader.getModuleJob (node:internal/modules/esm/loader:250:38)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:39)
+    at link (node:internal/modules/esm/module_job:75:36) {
+  url: 'file:///home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js',
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v18.20.8
+[2025-10-21 11:19:41] ERROR: Failed to generate standard standup report. Check log for details.
+[2025-10-21 11:19:41] Generating AI-enhanced standup report using Gemini...
+node:internal/errors:496
+    ErrorCaptureStackTrace(err);
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js' imported from /home/vohai/challenge-repo-20251018-035955/index.js
+    at new NodeError (node:internal/errors:405:5)
+    at finalizeResolution (node:internal/modules/esm/resolve:327:11)
+    at moduleResolve (node:internal/modules/esm/resolve:980:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:404:12)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:373:25)
+    at ModuleLoader.getModuleJob (node:internal/modules/esm/loader:250:38)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:39)
+    at link (node:internal/modules/esm/module_job:75:36) {
+  url: 'file:///home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js',
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v18.20.8
+[2025-10-21 11:19:41] ERROR: Failed to generate AI-enhanced standup report. Check log for details.
+[2025-10-21 11:19:41] Generating Git-only AI-enhanced standup report...
+node:internal/errors:496
+    ErrorCaptureStackTrace(err);
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js' imported from /home/vohai/challenge-repo-20251018-035955/index.js
+    at new NodeError (node:internal/errors:405:5)
+    at finalizeResolution (node:internal/modules/esm/resolve:327:11)
+    at moduleResolve (node:internal/modules/esm/resolve:980:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:404:12)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:373:25)
+    at ModuleLoader.getModuleJob (node:internal/modules/esm/loader:250:38)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:39)
+    at link (node:internal/modules/esm/module_job:75:36) {
+  url: 'file:///home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js',
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v18.20.8
+[2025-10-21 11:19:41] ERROR: Failed to generate Git-only AI-enhanced standup report. Check log for details.
+[2025-10-21 11:19:41] Generating Jira-only AI-enhanced standup report...
+node:internal/errors:496
+    ErrorCaptureStackTrace(err);
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js' imported from /home/vohai/challenge-repo-20251018-035955/index.js
+    at new NodeError (node:internal/errors:405:5)
+    at finalizeResolution (node:internal/modules/esm/resolve:327:11)
+    at moduleResolve (node:internal/modules/esm/resolve:980:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:404:12)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:373:25)
+    at ModuleLoader.getModuleJob (node:internal/modules/esm/loader:250:38)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:39)
+    at link (node:internal/modules/esm/module_job:75:36) {
+  url: 'file:///home/vohai/challenge-repo-20251018-035955/src/services/geminiService.js',
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v18.20.8
+[2025-10-21 11:19:41] ERROR: Failed to generate Jira-only AI-enhanced standup report. Check log for details.
+[2025-10-21 11:19:41] Daily standup report generation completed.
+[2025-10-21 11:19:41] Reports saved to:
+[2025-10-21 11:19:41]   - Standard report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:19:41]   - AI-enhanced report: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21-enhanced.md
+[2025-10-21 11:20:22] Starting daily standup report generation...
+[2025-10-21 11:20:22] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:29:03] Starting daily standup report generation...
+[2025-10-21 11:29:03] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+[2025-10-21 11:29:22] Starting daily standup report generation...
+[2025-10-21 11:29:22] Generating standard standup report...
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Gemini service initialized successfully
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Generating complete standup report with Git and Jira data...
+Collecting Git and Jira data for standup...
+Server is running on port 3000
+Current Git user: vohai10112005@gmail.com
+Fetching git logs from 2025-10-20 to 2025-10-21
+Git log options: --name-status --date=local --pretty=format:%h|%s|%an|%ae|%ad --since=2025-10-20 00:00:00 --until=2025-10-21 23:59:59
+Executing direct git command: git log --since="2025-10-20 00:00:00" --until="2025-10-21 23:59:59" --date=local --pretty=format:"%h|%s|%an|%ae|%ad"
+Direct git command found 8 commits
+Processing 8 commits...
+Commit: 1ef3647 | Delete DEMO_COMMANDS.md | Date: 2025-10-21 10:38:01 | Parsed Date: 2025-10-21
+Commit: baf2308 | Project completed | Date: 2025-10-21 10:36:34 | Parsed Date: 2025-10-21
+Commit: 0ffd642 | fix: Optimize and delete some unnecessary code | Date: 2025-10-21 02:53:00 | Parsed Date: 2025-10-21
+Commit: 7fe43e5 | Update the description of the project | Date: 2025-10-21 02:43:41 | Parsed Date: 2025-10-21
+Commit: fb73086 | feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files. | Date: 2025-10-21 01:10:09 | Parsed Date: 2025-10-21
+Commit: 9f4e47e | feat: Completed the Git generator | Date: 2025-10-20 05:07:15 | Parsed Date: 2025-10-20
+Commit: 30f5d6d | feat: Fix some logic and test the Git generate function | Date: 2025-10-20 04:00:09 | Parsed Date: 2025-10-20
+Commit: dca9c72 | feat: Testing Git standup report function | Date: 2025-10-20 03:19:56 | Parsed Date: 2025-10-20
+Commits organized by date: [ '2025-10-21', '2025-10-20' ]
+Connecting to Jira instance: https://vohai10112005.atlassian.net using v2 API
+Found 12 assigned issues
+Found 0 updated issues
+Starting standup generation with source data: Git data with 8 commits
+Standup date range: Yesterday=2025-10-20, Today=2025-10-21
+Standup file saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+Standup generated and saved to /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
+
+Standup preview:
+----------------------------------------
+
+# Daily Standup Update - 2025-10-21
+
+## Git Activity
+
+### Yesterday's Git Commits:
+Completed 3 Git commits:
+- feat: Completed the Git generator
+- feat: Fix some logic and test the Git generate function
+- feat: Testing Git standup report function
+
+### Today's Git Commits:
+Working on 5 Git commits:
+- Delete DEMO_COMMANDS.md
+- Project completed
+- fix: Optimize and delete some unnecessary code
+- Update the description of the project
+- feat: - Add the Jira generator, Gemini 2.0 Flash to enhance the standup report. - Add a cron job to automately generate the normal and AI-enhanced markdown files.
+
+## Jira Updates
+
+### Completed Issues:
+Completed issues:
+- SSP-23: As a user, I'd like a historical story to show in reports
+- SSP-22: As a user, I'd like a historical story to show in reports
+- SSP-21: As a user, I'd like a historical story to show in reports
+- SSP-20: As a user, I'd like a historical story to show in reports
+- SSP-19: As a user, I'd like a historical story to show in reports
+- SSP-18: As a user, I'd like a historical story to show in reports
+- SSP-17: Instructions for deleting this sample board and project are in the description for this issue >> Click the "SSP-17" link and read the description tab of the detail view for more
+
+### In Progress Issues:
+Working on:
+- SSP-11: Update task status by dragging and dropping from column to column >> Try dragging this task to "Done"
+- SSP-10: As a developer, I can update story and task status with drag and drop (click the triangle at far left of this story to show sub-tasks)
+
+### To Do Issues:
+Planning to start:
+- SSP-14: As a user, I can find important items on the board by using the customisable "Quick Filters" above >> Try clicking the "Only My Issues" Quick Filter above
+- SSP-13: As a developer, I can update details on an item using the Detail View >> Click the "SSP-13" link at the top of this card to open the detail view
+- SSP-7: This is a sample task. Tasks are used to break down the steps to implement a user story
+
+
+----------------------------------------
+
+
+Standup saved to: /home/vohai/challenge-repo-20251018-035955/data/standup-2025-10-21.md
